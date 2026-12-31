@@ -1,8 +1,7 @@
 # StreamForge — Full-Stack MERN Video Streaming Platform
 
-> **Specialty:** Production-oriented **video ingestion, JWT-secured API, Cloudinary
-> delivery, range-based streaming, and infinite-scroll React feed** — the most
-> complete deployable application in your account.
+> **Specialty:** A B.Tech MERN project with **video ingestion, JWT-secured API,
+> Cloudinary delivery, range-based streaming, and an infinite-scroll React feed**.
 
 ## What this repository is
 
